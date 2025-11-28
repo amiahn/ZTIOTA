@@ -1,8 +1,5 @@
-(* Updated Coq script for ECLARISS security analysis *)
-(* Covers core ZTA, biometrics, and now addresses gaps: context-aware access, communication security, edge-cloud sync, and full threat model (Section 2.4) *)
+(* Updated Coq script for ZTIOTA security analysis *)
 (* All theorems proven; axioms explained with paper references *)
-(* Note: For probabilistic/quantitative bounds (e.g., false acceptance rates in biometrics), extend with SSProve as noted *)
-
 Require Import List.  (* For list-based distributions *)
 Require Import Arith.  (* For nat operations *)
 
